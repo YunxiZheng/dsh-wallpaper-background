@@ -1,0 +1,78 @@
+{
+    "format":  1,
+    "title":  {
+                  "en":  "DSH Wallpaper Engine",
+                  "zh":  "DSH 壁纸引擎"
+              },
+    "description":  {
+                        "en":  "DeepSeek Harness community plugins",
+                        "zh":  "DeepSeek Harness 社区插件"
+                    },
+    "metadata":  {
+                     "categories":  {
+                                        "appearance":  {
+                                                           "title":  {
+                                                                         "en":  "Appearance",
+                                                                         "zh":  "外观"
+                                                                     }
+                                                       }
+                                    },
+                     "labels":  {
+                                    "wallpaper":  {
+                                                      "title":  {
+                                                                    "en":  "Wallpaper",
+                                                                    "zh":  "壁纸"
+                                                                }
+                                                  }
+                                }
+                 },
+    "plugins":  [
+                    {
+                        "name":  "dsh-wallpaper-background",
+                        "title":  {
+                                      "en":  "Wallpaper Engine Background",
+                                      "zh":  "壁纸引擎背景"
+                                  },
+                        "description":  {
+                                            "en":  "Use a local Wallpaper Engine library as the DeepSeek Harness conversation background: video playback, live web wallpapers, and scene wallpapers recorded once through Wallpaper Engine.",
+                                            "zh":  "把本机 Wallpaper Engine 壁纸用作 DeepSeek Harness 对话区域背景：视频播放、网页实时渲染，以及由壁纸引擎录制一次的场景循环。"
+                                        },
+                        "icon":  "icon.svg",
+                        "author":  "YunxiZheng",
+                        "homepage":  "https://github.com/YunxiZheng/dsh-wallpaper-background",
+                        "repository":  {
+                                           "url":  "https://github.com/YunxiZheng/dsh-wallpaper-background",
+                                           "directory":  "plugin"
+                                       },
+                        "metadata":  {
+                                         "category":  "appearance",
+                                         "keywords":  [
+                                                          "wallpaper engine",
+                                                          "background",
+                                                          "conversation",
+                                                          "live wallpaper",
+                                                          "scene",
+                                                          "web"
+                                                      ],
+                                         "labels":  [
+                                                        "wallpaper"
+                                                    ]
+                                     },
+                        "versions":  [
+                                         {
+                                             "version":  "1.1.0",
+                                             "publishTimestamp":  1795890689,
+                                             "source":  {
+                                                            "type":  "git",
+                                                            "url":  "https://github.com/YunxiZheng/dsh-wallpaper-background",
+                                                            "commit":  "d2205b3fd8a092f84cf028165af09416ed6d558f",
+                                                            "path":  "plugin"
+                                                        },
+                                             "engines":  {
+                                                             "dsh":  "\u003e=0.2.1-rc.5"
+                                                         }
+                                         }
+                                     ]
+                    }
+                ]
+}
