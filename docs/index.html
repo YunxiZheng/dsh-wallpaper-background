@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DSH Wallpaper Engine Background</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif; line-height: 1.65; background: #0f1622; color: #e8eef8; }
+    main { max-width: 780px; margin: 0 auto; padding: 56px 24px 72px; }
+    h1 { font-size: 28px; font-weight: 600; margin: 0 0 8px; }
+    h2 { font-size: 16px; font-weight: 600; margin: 32px 0 10px; }
+    p, li { color: #b9c6d9; font-size: 14px; }
+    a { color: #7db4ff; }
+    code, pre { background: #182236; border-radius: 8px; }
+    code { padding: 2px 6px; }
+    pre { padding: 12px 14px; overflow: auto; font-size: 12px; }
+    ul { padding-left: 20px; }
+    .tag { display: inline-block; margin: 0 6px 6px 0; padding: 2px 8px; border: 1px solid #2e4260; border-radius: 999px; color: #9fb4cf; font-size: 12px; }
+    @media (prefers-color-scheme: light) {
+      body { background: #f7f9fc; color: #16202e; }
+      p, li { color: #4b5b70; }
+      a { color: #1f6feb; }
+      code, pre { background: #e9eef6; }
+      .tag { border-color: #d3dded; color: #5b6c82; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>壁纸引擎背景</h1>
+    <p>把本机 Wallpaper Engine 的壁纸接入 DeepSeek Harness 对话区域：视频直接播放，网页壁纸实时渲染，场景壁纸由壁纸引擎渲染后录制为 1080p 循环。</p>
+    <p>
+      <span class="tag">DSH plugin</span>
+      <span class="tag">video</span>
+      <span class="tag">live web</span>
+      <span class="tag">recorded scene</span>
+      <span class="tag">tag filters</span>
+    </p>
+
+    <h2>安装</h2>
+    <ul>
+      <li><a href="https://github.com/YunxiZheng/dsh-wallpaper-background">GitHub 仓库</a>（源码与说明）</li>
+      <li><a href="https://github.com/YunxiZheng/dsh-wallpaper-background/releases/tag/v1.1.0">下载 1.1.0 发布包</a></li>
+      <li><a href="index.json">插件市场索引 index.json</a></li>
+    </ul>
+
+    <h2>DSH Discover 索引源</h2>
+    <p>在 DSH 的 设置 → 插件 → Discover → 索引源 中添加：</p>
+    <pre>https://yunxizheng.github.io/dsh-wallpaper-background/index.json</pre>
+
+    <h2>注意</h2>
+    <ul>
+      <li>场景录制需要 ffmpeg（<code>winget install Gyan.FFmpeg</code>），并保持 Wallpaper Engine 托盘程序运行。</li>
+      <li>录制时屏幕会被壁纸引擎全屏占用约 15 秒，录制结果为静音循环。</li>
+      <li>网页壁纸运行在沙盒 iframe 中，部分依赖同源存储或声音的网页壁纸会降级。</li>
+      <li>仅支持 Steam 版 Wallpaper Engine。</li>
+    </ul>
+  </main>
+</body>
+</html>

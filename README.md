@@ -38,7 +38,7 @@ https://yunxizheng.github.io/dsh-wallpaper-background/index.json
 ### 通过 Release 安装
 
 1. 从 [Releases](https://github.com/YunxiZheng/dsh-wallpaper-background/releases) 下载 `dsh-wallpaper-background-1.1.0.zip`。
-2. 解压后在 DSH 插件页选择“安装插件”，指向 `plugin` 文件夹；或在安装框填 `file:<解压目录>\plugin`。
+2. 解压得到 `dsh-wallpaper-background` 文件夹，在 DSH 插件页选择“安装插件”并指向它；或在安装框填 `file:<解压目录>\dsh-wallpaper-background`。
 3. 如果没有自动加载，重启一次 DSH。
 4. 打开 **设置 → 壁纸引擎背景**。
 
