@@ -1,0 +1,49 @@
+{
+  "name": "dsh-wallpaper-background",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Use a wallpaper installed by Wallpaper Engine as the DeepSeek Harness conversation background, with live scaling, motion and opacity options.",
+  "license": "MIT",
+  "author": "dsh-wallpaper-background contributors",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "wallpaper-engine",
+    "background",
+    "live-wallpaper",
+    "plugin"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "scan.js",
+    "scene.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings-general"
+      ]
+    }
+  }
+}

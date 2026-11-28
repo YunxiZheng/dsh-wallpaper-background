@@ -1,0 +1,2 @@
+b31270c6c7c502a0bdbe13dbec04e6b02ccfe51a193457143d41c6a647fddf48  dsh-wallpaper-background-1.1.0.tgz
+da50c8931ffb495b4b0479eb4fd7d36434c2d4e60a468903818a029a9cd4b5af  dsh-wallpaper-background-1.1.0.zip
